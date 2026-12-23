@@ -1,0 +1,8 @@
+{
+  "title": "Rank Theory",
+  "description": "SERPcraft delivers practical SEO insights on SERP features, search visibility, and ranking tactics, plus experiments and tips to help your content win.",
+  "baseUrl": "https://serpcraft.vercel.app",
+  "nav": [
+    { "label": "Home", "url": "/" }
+  ]
+}

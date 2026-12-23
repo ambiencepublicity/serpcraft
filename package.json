@@ -1,0 +1,12 @@
+{
+  "name": "optimization-station",
+  "version": "1.0.0",
+  "description": "A custom static site generator for Optimization Station",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "marked": "^9.1.0"
+  }
+}
